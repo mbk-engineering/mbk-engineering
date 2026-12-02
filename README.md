@@ -11,8 +11,6 @@ Building practical software, exploring reliable systems, and turning ideas into 
 
 </div>
 
----
-
 ## 👨‍💻 About Me
 
 I'm Mohamed, a software developer based in Tunisia with a strong interest in building useful, maintainable applications and understanding how systems work behind the scenes.
